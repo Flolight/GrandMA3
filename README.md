@@ -1,2 +1,4 @@
+
+
 # GrandMA3
-Various tools to work with GrandMA3 lighting software
+Various tools for working with GrandMA3 lighting software
